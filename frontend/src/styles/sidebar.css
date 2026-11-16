@@ -1,0 +1,118 @@
+
+.sidebar {
+  width: 255px;
+  height: 100vh;
+  position: fixed;
+  left: 0;
+  top: 0;
+  background: #11182a;
+  border-right: 1px solid #263149;
+  padding: 28px 18px;
+  display: flex;
+  flex-direction: column;
+  z-index: 10;
+}
+
+.sidebar-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 5px;
+  margin-bottom: 45px;
+}
+
+.logo-icon {
+  width: 43px;
+  height: 43px;
+  border-radius: 13px;
+  background: linear-gradient(135deg, #7664ff, #a36aff);
+  display: grid;
+  place-items: center;
+  color: white;
+}
+
+.sidebar-logo h2 {
+  font-size: 19px;
+  font-weight: 700;
+}
+
+.sidebar-logo span {
+  font-size: 10px;
+  color: #8b99b1;
+  display: block;
+  margin-top: 5px;
+}
+
+.menu-heading {
+  font-size: 10px;
+  font-weight: 700;
+  color: #73819b;
+  letter-spacing: 1.2px;
+  padding: 0 10px;
+  margin-bottom: 14px;
+}
+
+.menu-link {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 13px 12px;
+  margin-bottom: 7px;
+  border-radius: 9px;
+  text-decoration: none;
+  color: #9aa8be;
+  font-size: 13px;
+  font-weight: 500;
+  transition: 0.25s;
+}
+
+.menu-link:hover,
+.menu-link.active {
+  background: #252347;
+  color: #a99bff;
+}
+
+.settings-heading {
+  margin-top: 32px;
+}
+
+.sidebar-bottom {
+  margin-top: auto;
+}
+
+.sidebar-tip {
+  padding: 17px;
+  background: linear-gradient(135deg, #24204b, #29203f);
+  border: 1px solid #41366d;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  color: #aa9cff;
+}
+
+.sidebar-tip h4 {
+  color: #ffffff;
+  font-size: 12px;
+  margin: 12px 0 7px;
+}
+
+.sidebar-tip p {
+  color: #a7a1c2;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+.logout-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: transparent;
+  border: none;
+  color: #9aa8be;
+  padding: 12px;
+  font-size: 13px;
+}
+
+.logout-btn:hover {
+  color: #ff7777;
+}
